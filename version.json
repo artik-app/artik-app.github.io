@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 28,
-    "versionName": "1.4.0",
-    "url": "https://github.com/artik-app/artik-app.github.io/releases/latest/download/ARTIK-Android.apk",
-    "allPhonesUrl": "https://github.com/artik-app/artik-app.github.io/releases/latest/download/ARTIK-Android.apk",
-    "sha256": "f53382e34c434287ecd152acc26ba0623586c7e9e3045145135891c1c4f4598a"
+    "versionCode": 45,
+    "versionName": "1.5.0",
+    "url": "https://github.com/artik-app/artik-app.github.io/releases/download/v1.5.0-build45/ARTIK-Android-build45.apk",
+    "allPhonesUrl": "https://github.com/artik-app/artik-app.github.io/releases/download/v1.5.0-build45/ARTIK-Android-build45.apk",
+    "sha256": "f33dbda744300e9334eeb9403c507adc33ebb453d6505a9aeb01a3caeeeea249"
   },
   "windows": {
-    "url": "https://github.com/artik-app/artik-app.github.io/releases/latest/download/ARTIK-Windows-Setup.exe"
+    "url": "https://github.com/artik-app/artik-app.github.io/releases/download/windows-v2.17.0/ARTIK-Windows-Setup.exe"
   },
-  "updated": "2026-11-05T09:03:53.885Z"
+  "updated": "2026-12-02T14:36:14.037Z"
 }

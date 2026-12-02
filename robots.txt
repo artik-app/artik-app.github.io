@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /app/
-Sitemap: https://artikapp.com/sitemap.xml
+Sitemap: https://artik-app.artik-media.workers.dev/sitemap.xml
